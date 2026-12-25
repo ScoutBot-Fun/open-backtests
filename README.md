@@ -1,4 +1,4 @@
-# 可回測的預測市場研究
+# 可回測的交易研究
 
 每個題目附上規則、腳本和資料。任何人都能重算每個數字，或改規則再跑一次。
 
@@ -8,26 +8,26 @@ pip install -r requirements.txt
 ./run.sh full    # 從原始鏈上成交開始，下載約 55 GB，需要約 10 GB 磁碟
 ```
 
-| # | 題目 | 結論 |
-|---|---|---|
-| 001 | [多個聰明錢同時買同一個市場，是好信號嗎？](topics/001-smart-money-consensus/PREREG.md) | 看不出等第三個人比較好 |
+| # | Venue | 題目 | 結論 |
+|---|---|---|---|
+| 001 | Polymarket | [多個聰明錢同時買同一個市場，是好信號嗎？](topics/001-smart-money-consensus/PREREG.md) | 看不出等第三個人比較好 |
 
 ## 一個題目怎麼做
 
 1. **定題目：** 一個能用「是、不是、看不出來」回答的問題。
 2. **事前登記：** 在 `PREREG.md` 寫死名單、信號、進場價、費用和唯一一個主要檢定，提交之後才算報酬。之後的改動寫進「偏離紀錄」。
-3. **抓資料：** `pipeline/fetch.py` 下載固定版本的公開資料，只留研究需要的欄位。
-4. **分類：** `pipeline/classify.py` 用固定規則分市場類別，並和 Polymarket 自己的費率標籤核對。
+3. **抓資料：** 每個 venue 的程式放在自己的資料夾。Polymarket 是 `pipeline/polymarket/fetch.py`，下載固定版本的公開資料，只留研究需要的欄位。
+4. **分類：** `pipeline/polymarket/classify.py` 用固定規則分市場類別，並和 Polymarket 自己的費率標籤核對。
 5. **回測：** `study.py`。挑錢包只能用當時已結算的市場；進場價用信號之後別人真的成交的價格；一定要有隨機對照組。
 6. **統計：** `analyze.py` 把結果寫進 `results.json`。同一場比賽的市場算同一組，一起重抽。
 7. **寫稿：** 內文的數字一律從 `results.json` 填入，不手打。
 8. **發布前檢查：** 手算範例測試通過、另一套算法抽查一致、用資料包從頭重跑結果相同、列出不能說明什麼。
 
-## 分類的準確度
+## 分類的準確度（Polymarket）
 
 以 2026-05-01 到 08-08 建立的市場，和 Polymarket 的費率標籤比對（按成交金額）：體育標籤有 99.5% 分到體育類，天氣 94.9%，加密 98.6%。其他類別不細分。沒有費率標籤的市場無法核對。
 
-## 資料與限制
+## 資料與限制（001）
 
 - 原始資料：Polyflux Research，[Polymarket on-chain trades, 2022-2026](https://huggingface.co/datasets/ieshuaganocry/polymarket-onchain-trades)，CC BY 4.0，到 2026-10-26 為止，不會再更新。
 - 資料包裡的錢包是編號（地址的雜湊值），不是地址。從原始資料重跑可以對回地址。
@@ -43,6 +43,6 @@ pip install -r requirements.txt
 ## 授權
 
 - 腳本：MIT，見 `LICENSE`。
-- `data-pack/` 的資料：CC BY 4.0，由 Polyflux Research 的資料集篩選、彙總而來，使用時請註明出處。
+- `data-pack/001/` 的資料：CC BY 4.0，由 Polyflux Research 的資料集篩選、彙總而來，使用時請註明出處。
 
 本專案是歷史資料分析，不是投資建議。

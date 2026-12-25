@@ -8,7 +8,7 @@ case "${1:-check}" in
   check) out=data-pack/001 ;;
   full)
     out=data/001
-    python3 pipeline/fetch.py --from 2026-05-01 --to 2026-10-26 --out data/base
+    python3 pipeline/polymarket/fetch.py --from 2026-05-01 --to 2026-10-26 --out data/base
     python3 $topic/study.py --data data/base --out $out ;;
   *) sed -n 2,3p "$0"; exit 1 ;;
 esac

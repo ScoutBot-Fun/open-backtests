@@ -1,6 +1,6 @@
 """Download the pinned public dataset and keep only what a study needs.
 
-    python pipeline/fetch.py --from 2026-05-01 --to 2026-10-26 --out data/base
+    python pipeline/polymarket/fetch.py --from 2026-05-01 --to 2026-10-26 --out data/base
 
 For every day: download the raw file, write a slim parquet, delete the raw file.
 Finished days are skipped, so an interrupted run can be started again.

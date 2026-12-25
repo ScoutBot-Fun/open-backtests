@@ -2,7 +2,7 @@
 
     python topics/001-smart-money-consensus/study.py --data data/base --out data/001
 
-Reads the slim files from pipeline/fetch.py and config.json. Writes:
+Reads the slim files from pipeline/polymarket/fetch.py and config.json. Writes:
   wallets.parquet  every wallet that passed the activity filter, per month, with its rank
   entries.parquet  one row per simulated entry (list, month, market side, consensus level)
 Rules are fixed in PREREG.md. Nothing here looks at a payout before the wallet lists are chosen.
@@ -16,7 +16,7 @@ import sys
 import duckdb
 
 HERE = pathlib.Path(__file__).parent
-sys.path.insert(0, str(HERE.parents[1] / "pipeline"))
+sys.path.insert(0, str(HERE.parents[1] / "pipeline" / "polymarket"))
 from classify import CATEGORY, FEE_RATE, GROUP, START_KNOWN  # noqa: E402
 
 
