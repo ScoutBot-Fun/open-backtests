@@ -1,0 +1,33 @@
+{
+  "data_from": "2026-05-01",
+  "data_to": "2026-10-26",
+  "folds": [
+    "2026-07-01",
+    "2026-08-01",
+    "2026-09-01",
+    "2026-10-01"
+  ],
+  "lookback_days": 60,
+  "min_events": 30,
+  "min_buy_usd": 10000,
+  "min_one_sided": 0.8,
+  "min_t": 2.0,
+  "top_n": 500,
+  "placebo_seeds": 20,
+  "signal_usd": 100,
+  "window_hours": 24,
+  "levels": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "entry_from_s": 5,
+  "entry_to_s": 125,
+  "price_min": 0.05,
+  "price_max": 0.95,
+  "bootstrap": 5000,
+  "link_s": 60,
+  "link_min": 20,
+  "link_share": 0.2
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" font-family="system-ui,'Noto Sans TC','PingFang TC','Microsoft JhengHei','WenQuanYi Zen Hei',sans-serif" role="img" aria-label="等到第三個聰明錢才跟，報酬沒有明顯變好">
+<rect width="760" height="332" fill="#fff"/>
+<text x="24" y="34" font-size="19" font-weight="600" fill="#191919">等到第三個聰明錢才跟，報酬沒有明顯變好</text>
+<text x="24" y="58" font-size="13" fill="#666666">每筆同金額、扣手續費、抱到結算的平均報酬；橫線是 95% 區間</text>
+<line x1="210.0" x2="210.0" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="210.0" y="284" font-size="12" text-anchor="middle" fill="#666666">-8%</text>
+<line x1="275.7" x2="275.7" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="275.7" y="284" font-size="12" text-anchor="middle" fill="#666666">-6%</text>
+<line x1="341.4" x2="341.4" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="341.4" y="284" font-size="12" text-anchor="middle" fill="#666666">-4%</text>
+<line x1="407.1" x2="407.1" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="407.1" y="284" font-size="12" text-anchor="middle" fill="#666666">-2%</text>
+<line x1="472.9" x2="472.9" y1="84" y2="266" stroke="#666666" stroke-width="1"/>
+<text x="472.9" y="284" font-size="12" text-anchor="middle" fill="#666666">0%</text>
+<line x1="538.6" x2="538.6" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="538.6" y="284" font-size="12" text-anchor="middle" fill="#666666">+2%</text>
+<line x1="604.3" x2="604.3" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="604.3" y="284" font-size="12" text-anchor="middle" fill="#666666">+4%</text>
+<line x1="670.0" x2="670.0" y1="84" y2="266" stroke="#e4e4e4" stroke-width="1"/>
+<text x="670.0" y="284" font-size="12" text-anchor="middle" fill="#666666">+6%</text>
+<text x="24" y="116" font-size="15" fill="#191919">跟第一個</text><text x="24" y="134" font-size="12" fill="#666666">29,546 筆</text>
+<rect x="347.1" y="104" width="63.9" height="26" rx="4" fill="#e9e9e9"/>
+<line x1="350.1" x2="422.6" y1="117.0" y2="117.0" stroke="#a6a6a6" stroke-width="2"/><circle cx="386.1" cy="117.0" r="6" fill="#a6a6a6" stroke="#fff" stroke-width="2"/>
+<text x="736" y="122" font-size="15" font-weight="600" text-anchor="end" fill="#191919">-2.6%</text>
+<text x="24" y="174" font-size="15" fill="#191919">等第二個</text><text x="24" y="192" font-size="12" fill="#666666">4,962 筆</text>
+<rect x="355.9" y="162" width="72.4" height="26" rx="4" fill="#e9e9e9"/>
+<line x1="295.5" x2="461.4" y1="175.0" y2="175.0" stroke="#a6a6a6" stroke-width="2"/><circle cx="378.8" cy="175.0" r="6" fill="#a6a6a6" stroke="#fff" stroke-width="2"/>
+<text x="736" y="180" font-size="15" font-weight="600" text-anchor="end" fill="#191919">-2.9%</text>
+<text x="24" y="232" font-size="15" fill="#191919">等第三個</text><text x="24" y="250" font-size="12" fill="#666666">1,198 筆</text>
+<rect x="307.4" y="220" width="148.0" height="26" rx="4" fill="#e9e9e9"/>
+<line x1="269.8" x2="580.7" y1="233.0" y2="233.0" stroke="#257de0" stroke-width="2"/><circle cx="425.7" cy="233.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="736" y="238" font-size="15" font-weight="600" text-anchor="end" fill="#191919">-1.4%</text>
+<text x="24" y="318" font-size="12" fill="#666666">灰底：把聰明錢換成隨機活躍錢包，20 次抽樣的範圍。2026-07-01 到 10-26，Polymarket。</text></svg>
