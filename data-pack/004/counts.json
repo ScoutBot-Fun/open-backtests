@@ -1,0 +1,104 @@
+{
+ "first_signals": 52274,
+ "days": 13,
+ "days_kept": 8,
+ "signals_on_kept_days": 32226,
+ "in_price_range": 24070,
+ "could_enter": 5393,
+ "could_enter_unsettled": 103,
+ "exact": {
+  "primary": {
+   "n": 5290,
+   "events": 3315,
+   "ret": -0.0779,
+   "lo": -0.1089,
+   "hi": -0.0463
+  },
+  "chase_1c": {
+   "n": 10005,
+   "events": 4777,
+   "ret": -0.0612,
+   "lo": -0.0849,
+   "hi": -0.0368
+  },
+  "chase_3c": {
+   "n": 14723,
+   "events": 6019,
+   "ret": -0.0585,
+   "lo": -0.078,
+   "hi": -0.0375
+  },
+  "no_cap": {
+   "n": 21447,
+   "events": 7566,
+   "ret": -0.0892,
+   "lo": -0.1041,
+   "hi": -0.0738
+  },
+  "leader_all": {
+   "n": 22281,
+   "events": 7786,
+   "ret": 0.0285,
+   "lo": 0.0101,
+   "hi": 0.0469
+  },
+  "leader_we_could_buy": {
+   "n": 5307,
+   "events": 3330,
+   "ret": -0.117,
+   "lo": -0.1457,
+   "hi": -0.0862
+  },
+  "leader_we_could_not": {
+   "n": 16974,
+   "events": 6634,
+   "ret": 0.074,
+   "lo": 0.0522,
+   "hi": 0.0966
+  },
+  "within_3s": {
+   "n": 3961,
+   "events": 2697,
+   "ret": -0.0669,
+   "lo": -0.1037,
+   "hi": -0.0287
+  },
+  "over_3s": {
+   "n": 1329,
+   "events": 872,
+   "ret": -0.1109,
+   "lo": -0.175,
+   "hi": -0.0433
+  },
+  "sport": {
+   "n": 2653,
+   "events": 1095,
+   "ret": -0.078,
+   "lo": -0.1249,
+   "hi": -0.031
+  },
+  "not_sport": {
+   "n": 2637,
+   "events": 2220,
+   "ret": -0.0779,
+   "lo": -0.1198,
+   "hi": -0.0347
+  },
+  "without_updown": {
+   "n": 2917,
+   "events": 1301,
+   "ret": -0.0804,
+   "lo": -0.1237,
+   "hi": -0.0356
+  },
+  "primary_all_days": {
+   "n": 8503,
+   "events": 5294,
+   "ret": -0.0711,
+   "lo": -0.0962,
+   "hi": -0.045
+  }
+ },
+ "delay_s_median": 2.6,
+ "delay_s_p90": 4.6
+}
