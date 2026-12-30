@@ -1,0 +1,482 @@
+[
+ {
+  "model": "opus",
+  "order": "A01",
+  "match": 1.0,
+  "first": null,
+  "trades": 250,
+  "ref_trades": 250
+ },
+ {
+  "model": "sonnet",
+  "order": "A01",
+  "match": 1.0,
+  "first": null,
+  "trades": 250,
+  "ref_trades": 250
+ },
+ {
+  "model": "haiku",
+  "order": "A01",
+  "match": 1.0,
+  "first": null,
+  "trades": 250,
+  "ref_trades": 250
+ },
+ {
+  "model": "opus",
+  "order": "A02",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "sonnet",
+  "order": "A02",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "haiku",
+  "order": "A02",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "opus",
+  "order": "A03",
+  "match": 1.0,
+  "first": null,
+  "trades": 90,
+  "ref_trades": 90
+ },
+ {
+  "model": "sonnet",
+  "order": "A03",
+  "match": 1.0,
+  "first": null,
+  "trades": 90,
+  "ref_trades": 90
+ },
+ {
+  "model": "haiku",
+  "order": "A03",
+  "match": 1.0,
+  "first": null,
+  "trades": 90,
+  "ref_trades": 90
+ },
+ {
+  "model": "opus",
+  "order": "A04",
+  "match": 1.0,
+  "first": null,
+  "trades": 285,
+  "ref_trades": 285
+ },
+ {
+  "model": "sonnet",
+  "order": "A04",
+  "match": 1.0,
+  "first": null,
+  "trades": 285,
+  "ref_trades": 285
+ },
+ {
+  "model": "haiku",
+  "order": "A04",
+  "match": 1.0,
+  "first": null,
+  "trades": 285,
+  "ref_trades": 285
+ },
+ {
+  "model": "opus",
+  "order": "A05",
+  "match": 0.2625074985002999,
+  "first": 1164,
+  "trades": 120,
+  "ref_trades": 349
+ },
+ {
+  "model": "sonnet",
+  "order": "A05",
+  "match": 0.2625074985002999,
+  "first": 1164,
+  "trades": 120,
+  "ref_trades": 349
+ },
+ {
+  "model": "haiku",
+  "order": "A05",
+  "match": 0.2625074985002999,
+  "first": 1164,
+  "trades": 120,
+  "ref_trades": 349
+ },
+ {
+  "model": "opus",
+  "order": "A06",
+  "match": 1.0,
+  "first": null,
+  "trades": 509,
+  "ref_trades": 509
+ },
+ {
+  "model": "sonnet",
+  "order": "A06",
+  "match": 1.0,
+  "first": null,
+  "trades": 509,
+  "ref_trades": 509
+ },
+ {
+  "model": "haiku",
+  "order": "A06",
+  "match": 1.0,
+  "first": null,
+  "trades": 509,
+  "ref_trades": 509
+ },
+ {
+  "model": "opus",
+  "order": "A07",
+  "match": 1.0,
+  "first": null,
+  "trades": 1459,
+  "ref_trades": 1459
+ },
+ {
+  "model": "sonnet",
+  "order": "A07",
+  "match": 1.0,
+  "first": null,
+  "trades": 1459,
+  "ref_trades": 1459
+ },
+ {
+  "model": "haiku",
+  "order": "A07",
+  "match": 1.0,
+  "first": null,
+  "trades": 1459,
+  "ref_trades": 1459
+ },
+ {
+  "model": "opus",
+  "order": "A08",
+  "match": 1.0,
+  "first": null,
+  "trades": 371,
+  "ref_trades": 371
+ },
+ {
+  "model": "sonnet",
+  "order": "A08",
+  "match": 1.0,
+  "first": null,
+  "trades": 371,
+  "ref_trades": 371
+ },
+ {
+  "model": "haiku",
+  "order": "A08",
+  "match": 1.0,
+  "first": null,
+  "trades": 371,
+  "ref_trades": 371
+ },
+ {
+  "model": "opus",
+  "order": "A09",
+  "match": 0.43974480151228734,
+  "first": 1026,
+  "trades": 217,
+  "ref_trades": 217
+ },
+ {
+  "model": "sonnet",
+  "order": "A09",
+  "match": 0.43974480151228734,
+  "first": 1026,
+  "trades": 217,
+  "ref_trades": 217
+ },
+ {
+  "model": "haiku",
+  "order": "A09",
+  "match": 1.0,
+  "first": null,
+  "trades": 217,
+  "ref_trades": 217
+ },
+ {
+  "model": "opus",
+  "order": "A10",
+  "match": 1.0,
+  "first": null,
+  "trades": 68,
+  "ref_trades": 68
+ },
+ {
+  "model": "sonnet",
+  "order": "A10",
+  "match": 1.0,
+  "first": null,
+  "trades": 68,
+  "ref_trades": 68
+ },
+ {
+  "model": "haiku",
+  "order": "A10",
+  "match": 1.0,
+  "first": null,
+  "trades": 68,
+  "ref_trades": 68
+ },
+ {
+  "model": "opus",
+  "order": "A11",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "sonnet",
+  "order": "A11",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "haiku",
+  "order": "A11",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "opus",
+  "order": "A12",
+  "match": 1.0,
+  "first": null,
+  "trades": 251,
+  "ref_trades": 251
+ },
+ {
+  "model": "sonnet",
+  "order": "A12",
+  "match": 1.0,
+  "first": null,
+  "trades": 251,
+  "ref_trades": 251
+ },
+ {
+  "model": "haiku",
+  "order": "A12",
+  "match": 1.0,
+  "first": null,
+  "trades": 251,
+  "ref_trades": 251
+ },
+ {
+  "model": "opus",
+  "order": "A13",
+  "match": 0.3550084383996823,
+  "first": 1003,
+  "trades": 268,
+  "ref_trades": 655
+ },
+ {
+  "model": "sonnet",
+  "order": "A13",
+  "match": 0.3550084383996823,
+  "first": 1003,
+  "trades": 268,
+  "ref_trades": 655
+ },
+ {
+  "model": "haiku",
+  "order": "A13",
+  "match": 0.3550084383996823,
+  "first": 1003,
+  "trades": 268,
+  "ref_trades": 655
+ },
+ {
+  "model": "opus",
+  "order": "A14",
+  "match": 1.0,
+  "first": null,
+  "trades": 146,
+  "ref_trades": 146
+ },
+ {
+  "model": "sonnet",
+  "order": "A14",
+  "match": 1.0,
+  "first": null,
+  "trades": 146,
+  "ref_trades": 146
+ },
+ {
+  "model": "haiku",
+  "order": "A14",
+  "match": 1.0,
+  "first": null,
+  "trades": 146,
+  "ref_trades": 146
+ },
+ {
+  "model": "opus",
+  "order": "A15",
+  "match": 0.9935309338979064,
+  "first": 7871,
+  "trades": 570,
+  "ref_trades": 568
+ },
+ {
+  "model": "sonnet",
+  "order": "A15",
+  "match": 0.9935309338979064,
+  "first": 7871,
+  "trades": 570,
+  "ref_trades": 568
+ },
+ {
+  "model": "haiku",
+  "order": "A15",
+  "match": 0.9935309338979064,
+  "first": 7871,
+  "trades": 570,
+  "ref_trades": 568
+ },
+ {
+  "model": "opus",
+  "order": "A16",
+  "match": 1.0,
+  "first": null,
+  "trades": 138,
+  "ref_trades": 138
+ },
+ {
+  "model": "sonnet",
+  "order": "A16",
+  "match": 1.0,
+  "first": null,
+  "trades": 138,
+  "ref_trades": 138
+ },
+ {
+  "model": "haiku",
+  "order": "A16",
+  "match": 1.0,
+  "first": null,
+  "trades": 138,
+  "ref_trades": 138
+ },
+ {
+  "model": "opus",
+  "order": "A17",
+  "match": 1.0,
+  "first": null,
+  "trades": 154,
+  "ref_trades": 154
+ },
+ {
+  "model": "sonnet",
+  "order": "A17",
+  "match": 1.0,
+  "first": null,
+  "trades": 154,
+  "ref_trades": 154
+ },
+ {
+  "model": "haiku",
+  "order": "A17",
+  "match": 1.0,
+  "first": null,
+  "trades": 154,
+  "ref_trades": 154
+ },
+ {
+  "model": "opus",
+  "order": "A18",
+  "match": 0.8704168759417378,
+  "first": 1407,
+  "trades": 181,
+  "ref_trades": 188
+ },
+ {
+  "model": "sonnet",
+  "order": "A18",
+  "match": 0.8704168759417378,
+  "first": 1407,
+  "trades": 181,
+  "ref_trades": 188
+ },
+ {
+  "model": "haiku",
+  "order": "A18",
+  "match": 1.0,
+  "first": null,
+  "trades": 188,
+  "ref_trades": 188
+ },
+ {
+  "model": "opus",
+  "order": "A19",
+  "match": 0.7923170012722252,
+  "first": 1213,
+  "trades": 239,
+  "ref_trades": 187
+ },
+ {
+  "model": "sonnet",
+  "order": "A19",
+  "match": 0.7923170012722252,
+  "first": 1213,
+  "trades": 239,
+  "ref_trades": 187
+ },
+ {
+  "model": "haiku",
+  "order": "A19",
+  "match": 0.8806619119119119,
+  "first": 1221,
+  "trades": 196,
+  "ref_trades": 187
+ },
+ {
+  "model": "opus",
+  "order": "A20",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "sonnet",
+  "order": "A20",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ },
+ {
+  "model": "haiku",
+  "order": "A20",
+  "match": 1.0,
+  "first": null,
+  "trades": 266,
+  "ref_trades": 266
+ }
+]

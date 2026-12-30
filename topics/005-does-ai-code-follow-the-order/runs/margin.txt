@@ -1,0 +1,8 @@
+worst fall inside one bar -6.27%
+plan 2.0%, at most 100% of the account: 0 of 9 kept 2%, worst 5.12%
+plan 1.5%, at most 100% of the account: 0 of 9 kept 2%, worst 4.76%
+plan 1.0%, at most 100% of the account: 1 of 9 kept 2%, worst 4.45%
+plan 0.5%, at most 100% of the account: 8 of 9 kept 2%, worst 2.52%
+plan 1.0%, at most 40% of the account: 6 of 9 kept 2%, worst 2.06%
+plan 1.0%, at most 25% of the account: 9 of 9 kept 2%, worst 1.42%
+plan 2.0%, at most 25% of the account: 9 of 9 kept 2%, worst 1.42%

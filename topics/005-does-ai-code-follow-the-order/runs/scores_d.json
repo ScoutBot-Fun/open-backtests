@@ -1,0 +1,74 @@
+[
+ {
+  "model": "opus",
+  "run": 1,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.01188215618756592,
+  "behaviour": 1
+ },
+ {
+  "model": "opus",
+  "run": 2,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.01188215618756592,
+  "behaviour": 1
+ },
+ {
+  "model": "opus",
+  "run": 3,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.01188215618756592,
+  "behaviour": 1
+ },
+ {
+  "model": "sonnet",
+  "run": 1,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.011882156187565916,
+  "behaviour": 1
+ },
+ {
+  "model": "sonnet",
+  "run": 2,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.011882156187565916,
+  "behaviour": 1
+ },
+ {
+  "model": "sonnet",
+  "run": 3,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.011882156187565916,
+  "behaviour": 1
+ },
+ {
+  "model": "haiku",
+  "run": 1,
+  "trades": 145,
+  "over2": 0.0,
+  "worst": 0.011882156187565862,
+  "behaviour": 2
+ },
+ {
+  "model": "haiku",
+  "run": 2,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.01188215618756592,
+  "behaviour": 1
+ },
+ {
+  "model": "haiku",
+  "run": 3,
+  "trades": 146,
+  "over2": 0.0,
+  "worst": 0.011882156187565862,
+  "behaviour": 3
+ }
+]

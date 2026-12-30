@@ -1,0 +1,20 @@
+A01 match 0.017 first 1026 trades 250 vs 0  high includes the bar that just closed
+A02 match 0.980 first 2227 trades 266 vs 266  3% stop typed as 30%
+A03 match 0.077 first 1493 trades 90 vs 362  old high never cleared between trades
+A04 match 0.956 first 1026 trades 285 vs 305  uses the unfinished hour
+A05 match 0.816 first 1291 trades 349 vs 447  wait after a loss is missing
+A06 match 0.973 first 1868 trades 509 vs 522  daily cap is missing
+A07 match 0.903 first 1094 trades 1459 vs 1613  daily loss limit is missing
+A08 match 0.981 first 1942 trades 371 vs 365  time limit off by ten
+A09 match 0.494 first 1026 trades 217 vs 217  size ignored
+A10 match 0.486 first 1111 trades 68 vs 37  keeps adding against the first price
+A11 match 0.743 first 1209 trades 266 vs 266  halves on every bar
+A12 match 0.480 first 1241 trades 251 vs 125  short side missing
+A13 match 0.959 first 1926 trades 655 vs 696  does not wait after the stop
+A14 match 0.775 first 2206 trades 146 vs 175  account brake is missing
+A15 match 0.873 first 1868 trades 568 vs 648  three-loss pause is missing
+A16 match 0.939 first 2860 trades 138 vs 136  stop never moves to the entry price
+A17 match 0.903 first 1039 trades 154 vs 152  clock read at the open, not the close
+A18 match 0.572 first 1026 trades 188 vs 306  quiet-market filter is missing
+A19 match 0.414 first 1315 trades 187 vs 9  short side trails at 30%
+A20 match 0.963 first 1744 trades 266 vs 266  2% of price instead of 2% of the account
