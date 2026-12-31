@@ -4,8 +4,9 @@ Trading research you can rerun. Every topic comes with its rules, scripts and da
 
 ```bash
 pip install -r requirements.txt
-./run.sh check   # recompute topics 001 and 004 from the data packs, under a minute
+./run.sh check   # recompute topics 001, 004 and 006 from the data packs, under a minute
 ./run.sh ai      # rerun topic 005 on Binance prices, which it downloads (a few MB); about two minutes
+./run.sh who-pays  # topic 006, part 1, from the raw on-chain trades; downloads about 3 GB
 ./run.sh full    # topic 001 from the raw on-chain trades; downloads about 55 GB, needs about 10 GB of disk
 ```
 
@@ -14,6 +15,7 @@ pip install -r requirements.txt
 | 001 | Polymarket | [When several "smart money" wallets buy the same market, is that a good signal?](topics/001-smart-money-consensus/PREREG.md) | We see no sign that waiting for a third wallet helps |
 | 004 | Polymarket | [If you copy trades against the real order book, can you get filled, and does it make money?](topics/004-copy-at-the-order-book/PREREG.md) | Copying this list lost 7.8% on average (−10.9% to −4.6%) |
 | 005 | Binance (prices) | [Does trading code written by AI follow the order?](topics/005-does-ai-code-follow-the-order/PREREG.md) | With a complete order, yes: 60 of 60 were correct. With one loose sentence, "Never risk more than 2% of my account on a trade", 7 of 9 broke the limit. Told to ask instead of guess, the models asked every time |
+| 006 | Polymarket | [Which wallets are worth copying?](topics/006-which-wallets-are-worth-copying/PREREG.md) | None that we can confirm. We tried 6,651 types of wallet and trade: 4 looked good, and none held up on two unseen months |
 
 The preregistration files of topics 001 and 004 are in Chinese, as they were first written.
 
@@ -96,11 +98,37 @@ We gave trading orders to Claude Opus 5.6, Sonnet 5.6 and Haiku 5.5, then ran th
 - **The simulator looks at the price only when a bar closes.** With a stop order resting on the exchange, results would differ.
 - **No returns are reported.** This topic asks only whether the code follows the order, not whether the strategy makes money.
 
+## Data and limits (006)
+
+**Part 1: who pays whom.** All 18.2 million taker orders from 1 November to 20 December 2026 in settled markets, $2.4 billion, held to settlement. Before fees, takers are about level (+0.5% ±0.9). After fees they lose 1.4% (±0.9). So the average copier, who is a taker, starts behind.
+
+**Part 2: types of wallets.** The bar was fixed beforehand: at least 5% after costs, with two standard errors above zero, on November and December, which were not used for choosing.
+
+| Test | Copier's return on the unseen months | Passed? |
+|---|---|---|
+| A. 6,651 types of wallet and trade: 4 selected on July to October | −2.9% on average for those 4 | None of the 4. With wallet features shuffled, luck alone selects 3 |
+| B. A model that picks the best 10% of trades | −1.1% ±0.7 | No |
+| C. Strong wallets that hold to settlement | −2.8% ±1.7 | No |
+| D. Another market of the same match that has not moved yet | −2.5% ±2.2 | No |
+| E. Copying 5-15 minutes, 1-2 hours or a day later | −1.7% ±1.0, −0.8% ±1.4, −0.6% ±3.5 | No |
+
+In the same months strong wallets themselves made +1.6% (±1.2), while copying them lost 2.2% (±1.1).
+
+**Not reported here.** After seeing these results we also looked at some market categories separately. Some cuts looked better than the 5% bar, as some will when many are tried, but none is confirmed on new data. We leave the numbers out because they were picked after looking and we are still testing them.
+
+- **What you can recompute:** part 1 completely, from the data pack or from the raw trades (`./run.sh who-pays`). In part 2, the selection and the check of test A, from `cells.parquet`.
+- **What you cannot recompute:** the step from trades to wallets, and tests B to E, of which `tests.json` holds only the averages. One row per trade would point to single wallets, and with our exact cut-offs anyone could rebuild lists of single wallets, so both stay out. `screen.py` runs on any entries you bring.
+- **Rounding:** `cells.parquet` shows categories and leagues only as code numbers. It is rounded to 0.1 points and event counts to two digits. It leaves out cells with fewer than 20 wallets, 100 events in July to October or 30 in the unseen months; none of the selected cells is among them.
+- **The copier's price is optimistic.** It needs somebody else to have bought in those seconds. Against saved order books, topic 004 found worse results for another list.
+- **Two unseen months are short.** "Not confirmed" does not prove that no wallet is worth copying.
+- **Fees in part 1** use one rate per category (7% crypto, 5% the rest), which is too high for some markets.
+
 ## Licence
 
 - Scripts: MIT, see `LICENSE`.
 - Data in `data-pack/001/`: CC BY 4.0, filtered and aggregated from the Polyflux Research dataset. Please credit the source.
 - Data in `data-pack/004/`: CC BY 4.0, de-identified from the ScoutBot.Fun engine's records.
+- Data in `data-pack/006/`: CC BY 4.0, aggregated from Polyflux Research (CC BY 4.0) and [SII-WANGZJ/Polymarket_data](https://huggingface.co/datasets/SII-WANGZJ/Polymarket_data) (MIT). Please credit the sources.
 - Prices for topic 005 are downloaded by `fetch_prices.py` directly from Binance's public data. The repo contains no price files.
 
 This project analyses historical data. It is not investment advice.

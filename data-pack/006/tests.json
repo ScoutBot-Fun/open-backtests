@@ -1,0 +1,274 @@
+[
+ {
+  "test": "B model",
+  "what": "top 10% of signals by predicted return",
+  "period": "Oct",
+  "ret": -0.8,
+  "two_se": 0.9,
+  "events": 4700
+ },
+ {
+  "test": "B model",
+  "what": "top 10% of signals by predicted return",
+  "period": "Nov-Dec",
+  "ret": -1.1,
+  "two_se": 0.7,
+  "events": 9400
+ },
+ {
+  "test": "C holders",
+  "what": "all eligible wallets: copier",
+  "period": "Jul-Oct",
+  "ret": -2.3,
+  "two_se": 0.4,
+  "events": 37000
+ },
+ {
+  "test": "C holders",
+  "what": "all eligible wallets: the wallets themselves",
+  "period": "Jul-Oct",
+  "ret": 0.3,
+  "two_se": 0.5,
+  "events": 37000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets: copier",
+  "period": "Jul-Oct",
+  "ret": -1.6,
+  "two_se": 0.8,
+  "events": 20000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets: the wallets themselves",
+  "period": "Jul-Oct",
+  "ret": 3.2,
+  "two_se": 0.9,
+  "events": 20000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that hold to settlement (primary): copier",
+  "period": "Jul-Oct",
+  "ret": -1.8,
+  "two_se": 1.8,
+  "events": 6500
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that hold to settlement (primary): the wallets themselves",
+  "period": "Jul-Oct",
+  "ret": 1.4,
+  "two_se": 1.8,
+  "events": 6500
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that also sell: copier",
+  "period": "Jul-Oct",
+  "ret": -1.8,
+  "two_se": 1.0,
+  "events": 14000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that also sell: the wallets themselves",
+  "period": "Jul-Oct",
+  "ret": 3.8,
+  "two_se": 1.1,
+  "events": 14000
+ },
+ {
+  "test": "C holders",
+  "what": "all eligible wallets: copier",
+  "period": "Nov-Dec",
+  "ret": -2.0,
+  "two_se": 0.6,
+  "events": 18000
+ },
+ {
+  "test": "C holders",
+  "what": "all eligible wallets: the wallets themselves",
+  "period": "Nov-Dec",
+  "ret": 0.3,
+  "two_se": 0.7,
+  "events": 18000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets: copier",
+  "period": "Nov-Dec",
+  "ret": -2.2,
+  "two_se": 1.1,
+  "events": 10000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets: the wallets themselves",
+  "period": "Nov-Dec",
+  "ret": 1.6,
+  "two_se": 1.2,
+  "events": 10000
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that hold to settlement (primary): copier",
+  "period": "Nov-Dec",
+  "ret": -2.8,
+  "two_se": 1.7,
+  "events": 6100
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that hold to settlement (primary): the wallets themselves",
+  "period": "Nov-Dec",
+  "ret": 0.1,
+  "two_se": 1.9,
+  "events": 6100
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that also sell: copier",
+  "period": "Nov-Dec",
+  "ret": -0.8,
+  "two_se": 1.6,
+  "events": 5700
+ },
+ {
+  "test": "C holders",
+  "what": "strong wallets that also sell: the wallets themselves",
+  "period": "Nov-Dec",
+  "ret": 3.3,
+  "two_se": 2.0,
+  "events": 5700
+ },
+ {
+  "test": "D related",
+  "what": "another market of the same match, price not moved yet: strong wallets",
+  "period": "Jul-Oct",
+  "ret": -3.5,
+  "two_se": 1.6,
+  "events": 6400
+ },
+ {
+  "test": "D related",
+  "what": "another market of the same match, price not moved yet: weak wallets",
+  "period": "Jul-Oct",
+  "ret": -3.6,
+  "two_se": 1.4,
+  "events": 7300
+ },
+ {
+  "test": "D related",
+  "what": "another market of the same match, price not moved yet: strong wallets",
+  "period": "Nov-Dec",
+  "ret": -2.5,
+  "two_se": 2.2,
+  "events": 3200
+ },
+ {
+  "test": "D related",
+  "what": "another market of the same match, price not moved yet: weak wallets",
+  "period": "Nov-Dec",
+  "ret": -3.6,
+  "two_se": 1.8,
+  "events": 3600
+ },
+ {
+  "test": "E later",
+  "what": "same market, 5-15 min later: strong wallets",
+  "period": "Jul-Oct",
+  "ret": -1.8,
+  "two_se": 0.6,
+  "events": 26000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 5-15 min later: weak wallets",
+  "period": "Jul-Oct",
+  "ret": -3.1,
+  "two_se": 0.6,
+  "events": 28000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 1-2 h later: strong wallets",
+  "period": "Jul-Oct",
+  "ret": -2.1,
+  "two_se": 1.0,
+  "events": 23000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 1-2 h later: weak wallets",
+  "period": "Jul-Oct",
+  "ret": -3.2,
+  "two_se": 0.6,
+  "events": 27000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 24-26 h later: strong wallets",
+  "period": "Jul-Oct",
+  "ret": -1.6,
+  "two_se": 2.3,
+  "events": 4800
+ },
+ {
+  "test": "E later",
+  "what": "same market, 24-26 h later: weak wallets",
+  "period": "Jul-Oct",
+  "ret": -2.4,
+  "two_se": 2.1,
+  "events": 5100
+ },
+ {
+  "test": "E later",
+  "what": "same market, 5-15 min later: strong wallets",
+  "period": "Nov-Dec",
+  "ret": -1.7,
+  "two_se": 1.0,
+  "events": 13000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 5-15 min later: weak wallets",
+  "period": "Nov-Dec",
+  "ret": -3.1,
+  "two_se": 0.8,
+  "events": 13000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 1-2 h later: strong wallets",
+  "period": "Nov-Dec",
+  "ret": -0.8,
+  "two_se": 1.4,
+  "events": 11000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 1-2 h later: weak wallets",
+  "period": "Nov-Dec",
+  "ret": -2.5,
+  "two_se": 1.0,
+  "events": 12000
+ },
+ {
+  "test": "E later",
+  "what": "same market, 24-26 h later: strong wallets",
+  "period": "Nov-Dec",
+  "ret": -0.6,
+  "two_se": 3.5,
+  "events": 2600
+ },
+ {
+  "test": "E later",
+  "what": "same market, 24-26 h later: weak wallets",
+  "period": "Nov-Dec",
+  "ret": -1.9,
+  "two_se": 4.0,
+  "events": 1900
+ }
+]

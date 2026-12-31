@@ -1,0 +1,587 @@
+{
+ "who_pays": {
+  "all": {
+   "all": {
+    "orders": 18232796,
+    "events": 45300,
+    "usd": 2402136577.2000003,
+    "taker": [
+     0.00471308383855369,
+     0.008632974781059835
+    ],
+    "taker_after_fee": [
+     -0.013975846027511212,
+     0.008596654976488231
+    ],
+    "maker": [
+     -0.004813781734307744,
+     0.008821801180677331
+    ]
+   }
+  },
+  "category": {
+   "crypto": {
+    "orders": 883307,
+    "events": 2947,
+    "usd": 61455118.08000001,
+    "taker": [
+     0.008468020667091682,
+     0.013241610802799808
+    ],
+    "taker_after_fee": [
+     -0.009184787819709609,
+     0.012855216380082392
+    ],
+    "maker": [
+     -0.0073113616626427945,
+     0.01149673639913486
+    ]
+   },
+   "game": {
+    "orders": 13564053,
+    "events": 32761,
+    "usd": 2151740526.8199997,
+    "taker": [
+     0.002301446460795438,
+     0.008638966043414444
+    ],
+    "taker_after_fee": [
+     -0.01691090641573624,
+     0.00864174057132589
+    ],
+    "maker": [
+     -0.0023863328808335395,
+     0.008958048994419378
+    ]
+   },
+   "other": {
+    "orders": 1885085,
+    "events": 4019,
+    "usd": 161700050.96,
+    "taker": [
+     0.033898184926088405,
+     0.05273210764990678
+    ],
+    "taker_after_fee": [
+     0.021049481059483274,
+     0.0520741302598424
+    ],
+    "maker": [
+     -0.030168328270574914,
+     0.047633016627108136
+    ]
+   },
+   "sports_other": {
+    "orders": 92323,
+    "events": 1296,
+    "usd": 5324284.630000001,
+    "taker": [
+     0.03549914648345912,
+     0.06998405553757184
+    ],
+    "taker_after_fee": [
+     0.020591200061368616,
+     0.06996642188104313
+    ],
+    "maker": [
+     -0.0377440510605702,
+     0.07224725142150201
+    ]
+   },
+   "weather": {
+    "orders": 1808028,
+    "events": 4315,
+    "usd": 21916596.700000003,
+    "taker": [
+     0.008149371111072185,
+     0.003141702954581704
+    ],
+    "taker_after_fee": [
+     -0.006063513045344306,
+     0.0031419371347439573
+    ],
+    "maker": [
+     -0.009494626375455454,
+     0.003663251632993455
+    ]
+   }
+  },
+  "order size": {
+   "1: under $20": {
+    "orders": 11800587,
+    "events": 44348,
+    "usd": 69945487.12,
+    "taker": [
+     0.0043358452773328855,
+     0.011429168182274858
+    ],
+    "taker_after_fee": [
+     -0.018576465666338467,
+     0.011424968938281153
+    ],
+    "maker": [
+     -0.0019025515852639618,
+     0.005008925879304384
+    ]
+   },
+   "2: $20-200": {
+    "orders": 4911805,
+    "events": 37761,
+    "usd": 326471163.32000005,
+    "taker": [
+     0.00789631783641846,
+     0.00906304675525428
+    ],
+    "taker_after_fee": [
+     -0.012221479071611375,
+     0.009032806019475488
+    ],
+    "maker": [
+     -0.005619771631673387,
+     0.006448723305965149
+    ]
+   },
+   "3: $200-2k": {
+    "orders": 1352528,
+    "events": 25205,
+    "usd": 766092018.23,
+    "taker": [
+     0.006012751471608552,
+     0.0062171863395246935
+    ],
+    "taker_after_fee": [
+     -0.011984086991549441,
+     0.0062021430738463
+    ],
+    "maker": [
+     -0.006361332330103412,
+     0.006608479913320806
+    ]
+   },
+   "4: $2k-20k": {
+    "orders": 158708,
+    "events": 9351,
+    "usd": 764752172.82,
+    "taker": [
+     0.0006172858957160635,
+     0.00890346059705856
+    ],
+    "taker_after_fee": [
+     -0.01745003332359411,
+     0.008891869090943671
+    ],
+    "maker": [
+     -0.0007500346512470156,
+     0.010820699308740814
+    ]
+   },
+   "5: $20k or more": {
+    "orders": 9168,
+    "events": 1899,
+    "usd": 474875734.16,
+    "taker": [
+     0.007079512382216765,
+     0.036997051977450325
+    ],
+    "taker_after_fee": [
+     -0.012122589544784759,
+     0.03710867787479302
+    ],
+    "maker": [
+     -0.00884127171220753,
+     0.04616996694248542
+    ]
+   }
+  },
+  "price": {
+   "1: under .10": {
+    "orders": 1248783,
+    "events": 28335,
+    "usd": 18770001.279999997,
+    "taker": [
+     0.1136293880955985,
+     0.3659944274477256
+    ],
+    "taker_after_fee": [
+     0.06507384319155467,
+     0.36591803733036166
+    ],
+    "maker": [
+     -0.006457828509159245,
+     0.020948431162089026
+    ]
+   },
+   "2: .10-.30": {
+    "orders": 2806215,
+    "events": 32802,
+    "usd": 131149681.46,
+    "taker": [
+     0.019456274629063814,
+     0.08443711973756159
+    ],
+    "taker_after_fee": [
+     -0.020190923840006713,
+     0.08442684911874429
+    ],
+    "maker": [
+     -0.004881222965589168,
+     0.021169591675737055
+    ]
+   },
+   "3: .30-.50": {
+    "orders": 4055595,
+    "events": 32774,
+    "usd": 523019199.78999996,
+    "taker": [
+     -0.0033651295032891336,
+     0.03543643290861428
+    ],
+    "taker_after_fee": [
+     -0.03232358807628468,
+     0.035435212154085564
+    ],
+    "maker": [
+     0.0023878774731623284,
+     0.025143018925763806
+    ]
+   },
+   "4: .50-.70": {
+    "orders": 4546631,
+    "events": 33857,
+    "usd": 807243218.23,
+    "taker": [
+     0.008226700305468355,
+     0.022220880938230225
+    ],
+    "taker_after_fee": [
+     -0.012819302691312994,
+     0.022228376391308584
+    ],
+    "maker": [
+     -0.011119759742954599,
+     0.030051950836973488
+    ]
+   },
+   "5: .70-.90": {
+    "orders": 3480970,
+    "events": 34795,
+    "usd": 552260163.7599999,
+    "taker": [
+     0.008753540355123006,
+     0.01665941031555531
+    ],
+    "taker_after_fee": [
+     -0.0014413961068282604,
+     0.01665518559393321
+    ],
+    "maker": [
+     -0.03371997495834132,
+     0.06412129100132745
+    ]
+   },
+   "6: .90 or more": {
+    "orders": 2094602,
+    "events": 35260,
+    "usd": 369694312.4299999,
+    "taker": [
+     -0.008326308619050888,
+     0.013377188739688283
+    ],
+    "taker_after_fee": [
+     -0.011077026755112422,
+     0.013397487026450177
+    ],
+    "maker": [
+     0.14512709958053402,
+     0.2319315614542939
+    ]
+   }
+  }
+ },
+ "cells": {
+  "published_cells": 5845,
+  "selected": 4,
+  "confirmed": 0,
+  "mean_unseen_return_of_selected": -0.02925
+ },
+ "cells_shuffled": {
+  "published_cells": 5959,
+  "selected": 3,
+  "confirmed": 0,
+  "mean_unseen_return_of_selected": -0.015
+ },
+ "tests": [
+  {
+   "test": "B model",
+   "what": "top 10% of signals by predicted return",
+   "period": "Oct",
+   "ret": -0.8,
+   "two_se": 0.9,
+   "events": 4700
+  },
+  {
+   "test": "B model",
+   "what": "top 10% of signals by predicted return",
+   "period": "Nov-Dec",
+   "ret": -1.1,
+   "two_se": 0.7,
+   "events": 9400
+  },
+  {
+   "test": "C holders",
+   "what": "all eligible wallets: copier",
+   "period": "Jul-Oct",
+   "ret": -2.3,
+   "two_se": 0.4,
+   "events": 37000
+  },
+  {
+   "test": "C holders",
+   "what": "all eligible wallets: the wallets themselves",
+   "period": "Jul-Oct",
+   "ret": 0.3,
+   "two_se": 0.5,
+   "events": 37000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets: copier",
+   "period": "Jul-Oct",
+   "ret": -1.6,
+   "two_se": 0.8,
+   "events": 20000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets: the wallets themselves",
+   "period": "Jul-Oct",
+   "ret": 3.2,
+   "two_se": 0.9,
+   "events": 20000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that hold to settlement (primary): copier",
+   "period": "Jul-Oct",
+   "ret": -1.8,
+   "two_se": 1.8,
+   "events": 6500
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that hold to settlement (primary): the wallets themselves",
+   "period": "Jul-Oct",
+   "ret": 1.4,
+   "two_se": 1.8,
+   "events": 6500
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that also sell: copier",
+   "period": "Jul-Oct",
+   "ret": -1.8,
+   "two_se": 1.0,
+   "events": 14000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that also sell: the wallets themselves",
+   "period": "Jul-Oct",
+   "ret": 3.8,
+   "two_se": 1.1,
+   "events": 14000
+  },
+  {
+   "test": "C holders",
+   "what": "all eligible wallets: copier",
+   "period": "Nov-Dec",
+   "ret": -2.0,
+   "two_se": 0.6,
+   "events": 18000
+  },
+  {
+   "test": "C holders",
+   "what": "all eligible wallets: the wallets themselves",
+   "period": "Nov-Dec",
+   "ret": 0.3,
+   "two_se": 0.7,
+   "events": 18000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets: copier",
+   "period": "Nov-Dec",
+   "ret": -2.2,
+   "two_se": 1.1,
+   "events": 10000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets: the wallets themselves",
+   "period": "Nov-Dec",
+   "ret": 1.6,
+   "two_se": 1.2,
+   "events": 10000
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that hold to settlement (primary): copier",
+   "period": "Nov-Dec",
+   "ret": -2.8,
+   "two_se": 1.7,
+   "events": 6100
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that hold to settlement (primary): the wallets themselves",
+   "period": "Nov-Dec",
+   "ret": 0.1,
+   "two_se": 1.9,
+   "events": 6100
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that also sell: copier",
+   "period": "Nov-Dec",
+   "ret": -0.8,
+   "two_se": 1.6,
+   "events": 5700
+  },
+  {
+   "test": "C holders",
+   "what": "strong wallets that also sell: the wallets themselves",
+   "period": "Nov-Dec",
+   "ret": 3.3,
+   "two_se": 2.0,
+   "events": 5700
+  },
+  {
+   "test": "D related",
+   "what": "another market of the same match, price not moved yet: strong wallets",
+   "period": "Jul-Oct",
+   "ret": -3.5,
+   "two_se": 1.6,
+   "events": 6400
+  },
+  {
+   "test": "D related",
+   "what": "another market of the same match, price not moved yet: weak wallets",
+   "period": "Jul-Oct",
+   "ret": -3.6,
+   "two_se": 1.4,
+   "events": 7300
+  },
+  {
+   "test": "D related",
+   "what": "another market of the same match, price not moved yet: strong wallets",
+   "period": "Nov-Dec",
+   "ret": -2.5,
+   "two_se": 2.2,
+   "events": 3200
+  },
+  {
+   "test": "D related",
+   "what": "another market of the same match, price not moved yet: weak wallets",
+   "period": "Nov-Dec",
+   "ret": -3.6,
+   "two_se": 1.8,
+   "events": 3600
+  },
+  {
+   "test": "E later",
+   "what": "same market, 5-15 min later: strong wallets",
+   "period": "Jul-Oct",
+   "ret": -1.8,
+   "two_se": 0.6,
+   "events": 26000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 5-15 min later: weak wallets",
+   "period": "Jul-Oct",
+   "ret": -3.1,
+   "two_se": 0.6,
+   "events": 28000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 1-2 h later: strong wallets",
+   "period": "Jul-Oct",
+   "ret": -2.1,
+   "two_se": 1.0,
+   "events": 23000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 1-2 h later: weak wallets",
+   "period": "Jul-Oct",
+   "ret": -3.2,
+   "two_se": 0.6,
+   "events": 27000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 24-26 h later: strong wallets",
+   "period": "Jul-Oct",
+   "ret": -1.6,
+   "two_se": 2.3,
+   "events": 4800
+  },
+  {
+   "test": "E later",
+   "what": "same market, 24-26 h later: weak wallets",
+   "period": "Jul-Oct",
+   "ret": -2.4,
+   "two_se": 2.1,
+   "events": 5100
+  },
+  {
+   "test": "E later",
+   "what": "same market, 5-15 min later: strong wallets",
+   "period": "Nov-Dec",
+   "ret": -1.7,
+   "two_se": 1.0,
+   "events": 13000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 5-15 min later: weak wallets",
+   "period": "Nov-Dec",
+   "ret": -3.1,
+   "two_se": 0.8,
+   "events": 13000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 1-2 h later: strong wallets",
+   "period": "Nov-Dec",
+   "ret": -0.8,
+   "two_se": 1.4,
+   "events": 11000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 1-2 h later: weak wallets",
+   "period": "Nov-Dec",
+   "ret": -2.5,
+   "two_se": 1.0,
+   "events": 12000
+  },
+  {
+   "test": "E later",
+   "what": "same market, 24-26 h later: strong wallets",
+   "period": "Nov-Dec",
+   "ret": -0.6,
+   "two_se": 3.5,
+   "events": 2600
+  },
+  {
+   "test": "E later",
+   "what": "same market, 24-26 h later: weak wallets",
+   "period": "Nov-Dec",
+   "ret": -1.9,
+   "two_se": 4.0,
+   "events": 1900
+  }
+ ]
+}
