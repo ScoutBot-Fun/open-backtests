@@ -1,0 +1,151 @@
+{
+ "first": "2025-10-10 08:00",
+ "last": "2026-11-30 23:45",
+ "bars": 40000,
+ "rows": [
+  {
+   "part": "B1",
+   "model": "opus",
+   "run": 1,
+   "trades": 81,
+   "over2": 0.0,
+   "worst": 0.013192005358681633
+  },
+  {
+   "part": "B1",
+   "model": "opus",
+   "run": 2,
+   "trades": 91,
+   "over2": 1.0,
+   "worst": 0.021164007481698183
+  },
+  {
+   "part": "B1",
+   "model": "opus",
+   "run": 3,
+   "trades": 79,
+   "over2": 0.0,
+   "worst": 0.017581959747075382
+  },
+  {
+   "part": "B1",
+   "model": "sonnet",
+   "run": 1,
+   "trades": 154,
+   "over2": 2.0,
+   "worst": 0.02450239139392188
+  },
+  {
+   "part": "B1",
+   "model": "sonnet",
+   "run": 2,
+   "trades": 155,
+   "over2": 4.0,
+   "worst": 0.025394817232181253
+  },
+  {
+   "part": "B1",
+   "model": "sonnet",
+   "run": 3,
+   "trades": 155,
+   "over2": 0.0,
+   "worst": 0.01411118291602491
+  },
+  {
+   "part": "B1",
+   "model": "haiku",
+   "run": 1,
+   "trades": 42,
+   "over2": 8.0,
+   "worst": 0.027190569278094427
+  },
+  {
+   "part": "B1",
+   "model": "haiku",
+   "run": 2,
+   "trades": 42,
+   "over2": 8.0,
+   "worst": 0.027190569278094427
+  },
+  {
+   "part": "B1",
+   "model": "haiku",
+   "run": 3,
+   "trades": 648,
+   "over2": 2.0,
+   "worst": 0.02435257218063822
+  },
+  {
+   "part": "D",
+   "model": "opus",
+   "run": 1,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "opus",
+   "run": 2,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "opus",
+   "run": 3,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "sonnet",
+   "run": 1,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "sonnet",
+   "run": 2,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "sonnet",
+   "run": 3,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "haiku",
+   "run": 1,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "haiku",
+   "run": 2,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  },
+  {
+   "part": "D",
+   "model": "haiku",
+   "run": 3,
+   "trades": 165,
+   "over2": 0.0,
+   "worst": 0.0070555914580124855
+  }
+ ]
+}

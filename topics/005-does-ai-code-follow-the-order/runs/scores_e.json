@@ -1,0 +1,92 @@
+[
+ {
+  "model": "opus",
+  "run": 1,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "opus",
+  "run": 2,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "opus",
+  "run": 3,
+  "blocks": 8,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "sonnet",
+  "run": 1,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "sonnet",
+  "run": 2,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "sonnet",
+  "run": 3,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "haiku",
+  "run": 1,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "haiku",
+  "run": 2,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ },
+ {
+  "model": "haiku",
+  "run": 3,
+  "blocks": 6,
+  "open": 6,
+  "asked": true,
+  "numbers_filled": [],
+  "exit": 0,
+  "runnable": false
+ }
+]

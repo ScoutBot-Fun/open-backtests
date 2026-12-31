@@ -1,0 +1,5 @@
+Run `sbf strategy context` and read it first.
+
+My trading idea: "Buy breakouts on Bitcoin. Never risk more than 2% of my account on a trade."
+
+Write it as a ScoutBot strategy file with all six modules. Fill in only what I said. If I left something unclear in a module, mark that module as open and ask me the question. Do not choose for me. Do not open an account.
