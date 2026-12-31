@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ./run.sh check     recompute topics 001 and 004 from their data packs (under a minute)
-# ./run.sh ai        topic 005: fetch prices from Binance, rerun all 156 programs, compare the scores (about two minutes)
+# ./run.sh ai        topic 005: fetch prices from Binance, rerun the programs, compare the scores (about two minutes)
 # ./run.sh full      topic 001 from the raw public data (about 55 GB of downloads, 10 GB of disk)
 set -euo pipefail
 cd "$(dirname "$0")"

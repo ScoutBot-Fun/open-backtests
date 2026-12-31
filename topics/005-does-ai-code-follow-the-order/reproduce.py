@@ -1,7 +1,8 @@
-"""python3 reproduce.py : fetch the prices from Binance, run all 156 programs again, compare with the stored scores. Needs numpy. About two minutes."""
-import json, pathlib, subprocess, sys, tempfile
+"""python3 reproduce.py : fetch the prices from Binance, run all 156 programs again, then 18 of them on the newest 14 months, compare with the stored scores.
+Part E (strategy files) is checked too if the public `sbf` command is installed. Needs numpy. About two minutes."""
+import json, pathlib, shutil, subprocess, sys, tempfile
 HERE = pathlib.Path(__file__).resolve().parent; RUNS = HERE / "runs"
-FILES = ["scores.json", "scores_c.json", "scores_d.json"]
+FILES = ["scores.json", "scores_c.json", "scores_d.json", "scores_f.json"] + (["scores_e.json"] if shutil.which("sbf") else [])
 
 def same(a, b):
     if isinstance(a, dict): return isinstance(b, dict) and a.keys() == b.keys() and all(same(a[k], b[k]) for k in a if k != "sec")  # sec: how long a run took
@@ -19,6 +20,9 @@ if __name__ == "__main__":
         prices = d + "/prices.csv"; go("fetch_prices.py", prices)
         try:
             for s in ("score.py", "score_c.py", "score_d.py"): go(s, prices)
+            go("score_f.py")  # downloads the newer months itself
+            if "scores_e.json" in FILES: go("score_e.py")
+            else: print("skipping score_e.py: the sbf command is not installed (scoutbot.fun/install.sh)")
             ok = {f: same(json.loads(before[f]), json.loads((RUNS / f).read_text())) for f in FILES}
         finally:
             for f in FILES: (RUNS / f).write_text(before[f])

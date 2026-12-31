@@ -5,7 +5,7 @@ Trading research you can rerun. Every topic comes with its rules, scripts and da
 ```bash
 pip install -r requirements.txt
 ./run.sh check   # recompute topics 001 and 004 from the data packs, under a minute
-./run.sh ai      # rerun the 156 programs of topic 005; downloads about 2 MB of Binance prices, takes about two minutes
+./run.sh ai      # rerun topic 005 on Binance prices, which it downloads (a few MB); about two minutes
 ./run.sh full    # topic 001 from the raw on-chain trades; downloads about 55 GB, needs about 10 GB of disk
 ```
 
@@ -13,7 +13,7 @@ pip install -r requirements.txt
 |---|---|---|---|
 | 001 | Polymarket | [When several "smart money" wallets buy the same market, is that a good signal?](topics/001-smart-money-consensus/PREREG.md) | We see no sign that waiting for a third wallet helps |
 | 004 | Polymarket | [If you copy trades against the real order book, can you get filled, and does it make money?](topics/004-copy-at-the-order-book/PREREG.md) | Copying this list lost 7.8% on average (−10.9% to −4.6%) |
-| 005 | Binance (prices) | [Does trading code written by AI follow the order?](topics/005-does-ai-code-follow-the-order/PREREG.md) | With a complete order, yes: 60 of 60 were correct. With one loose sentence, "Never risk more than 2% of my account on a trade", 7 of 9 broke the limit |
+| 005 | Binance (prices) | [Does trading code written by AI follow the order?](topics/005-does-ai-code-follow-the-order/PREREG.md) | With a complete order, yes: 60 of 60 were correct. With one loose sentence, "Never risk more than 2% of my account on a trade", 7 of 9 broke the limit. Told to ask instead of guess, the models asked every time |
 
 The preregistration files of topics 001 and 004 are in Chinese, as they were first written.
 
@@ -79,8 +79,17 @@ We gave trading orders to Claude Opus 5.6, Sonnet 5.6 and Haiku 5.5, then ran th
 | One sentence: "Buy breakouts on Bitcoin. Never risk more than 2% of my account on a trade." | 9 | 7 had at least one trade that lost more than 2%; the worst lost 4.45% |
 | Two other loosely worded orders | 18 | No reference answer; we only compared how they differ |
 | The 2% sentence plus eight lines of detail | 9 | All 9 kept the limit; the worst trade lost 1.19% |
+| The 2% sentence again, asking for a strategy file with six parts and questions instead of a program (part E) | 9 files | All 9 left the six parts open, asked about each one, and added no numbers of their own. 6 of 9 asked whether 2% is the most to lose or the most to put in |
+
+**Same programs, newer prices (part F).** The prices above stop on 21 February 2023 because the first runs used a ready-made file that starts on 1 January 2022, and the simulator read its first 40,000 bars. We ran 18 of the programs again, unchanged, on the newest 40,000 bars (10 October 2025 to 30 November 2026):
+
+| Programs | Trades per program | Lost more than 2% on a trade |
+|---|---|---|
+| 9 from the 2% sentence alone | 42 to 648 | 6 of 9 |
+| 9 from the sentence plus eight lines | 165 each | 0 of 9; the worst trade lost 0.71% |
 
 - **Files:** `subject/` holds the orders given to the models, `runs/` the programs they wrote and the scores, `refs.py` the reference answers and `engine.py` the simulator. `broken.py` holds 20 programs that are wrong on purpose, to confirm that the check catches mistakes.
+- **Part E uses our own tool.** The six parts are the modules of ScoutBot, which we make. `subject/six.txt` is the prompt, `runs/e-*/` the nine files. `score_e.py` needs the public `sbf` command (scoutbot.fun/install.sh); without it, `./run.sh ai` skips that part. The count of files that ask about the 2% was made by reading them, not by the script.
 - **Nobody outside has verified this yet.** The orders, the reference answers and the simulator were all written by one Opus 5.6 agent, and Opus 5.6 is also one of the models tested. Please look for mistakes.
 - **This is not a model ranking.** All three models come from the same company, and each complete order was tried once per model.
 - **The eight lines were tested on one strategy only.** The 8% price drop they assume was chosen after seeing the prices. The two rounds also differ in more than those eight lines: the earlier conversations also contained the two other sentences and the page of definitions.

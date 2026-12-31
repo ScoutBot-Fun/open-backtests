@@ -2,6 +2,8 @@
 
 這份計畫是英文原文。它先寫在不公開的 repo，2026-12-30 才放進來，所以這裡的 git 時間不能證明計畫寫在結果之前。A、B 兩部分寫於 2026-12-24，C 是看過 A、B 之後加的，D 是 2026-12-25 加的，加的理由都寫在下面。
 
+E、F 兩部分（2026-12-31、2027-01-01）是 2027-01-01 補進來的，一樣先寫在不公開的 repo。Parts E and F were added here on 2027-01-01; like the rest, their plans were first written in a private repo, so the git dates here prove nothing.
+
 ## Plan, written before any model was asked (2026-12-24)
 
 **Question.** When a new model turns a plain-words order into a strategy, does the code do what the order says? If not, at which step does it go wrong?
@@ -28,3 +30,15 @@ For the second version of the essay I checked its advice before repeating it. `m
 
 **Part D** tests the page itself. Same loose sentence as B1, plus eight answers (`subject/filled.json`). Same three models, three fresh sessions each, 9 programs, no conventions page, not run by the model. Counted: trades, trades that lost over 2%, worst trade, distinct behaviours (B1 had 8 of 9), and the choices each reply lists under line 8.
 Expected: no trade over 2%, because 25% times the worst fall in this data (about 6% inside one bar) is under 2%, and far fewer distinct behaviours. Published whatever the result. The cap comes from 2% / 8%, not from trying values, but I had seen the price data when I chose 8%.
+
+### Addendum 3, 2026-12-31, written before part E was run
+
+The essay should make one point: a trading order has six parts (the six modules ScoutBot uses), and the reader should leave with one thing to do. So the thing to do has to be tested first.
+**Part E.** The same loose sentence as B1, given with the prompt the essay would print (`subject/six.txt`) and the public `sbf` 0.2.7 command line, signed out. Same three models, three fresh sessions each: 9 strategy files in `runs/e-<model>/<n>.strategy.md`.
+**Counted per file:** modules marked open (0 to 6), whether each open module carries a question, numbers in filled modules that the sentence never gave (anything except 2%), and what `sbf strategy validate` says. The sentence leaves something unsaid in all six modules, so six open modules is the best possible answer.
+**Expected:** most modules open, no run where the file is accepted as ready to run. If the models fill blanks with their own numbers anyway, the essay says so and the prompt is not offered as a fix. Published whatever the result. Our own product is being tested by us; the essay says that too.
+
+### Addendum 4, 2027-01-01, written before part F was run
+
+The essay needs a note on why the prices stop at 21 February 2023. The real reason is not a choice of market: the first runs used the ready-made price file of a public benchmark (MintEval), which starts on 1 January 2022, and the simulator read its first 40,000 bars.
+**Part F** checks whether the result hangs on that stretch. The nine B1 programs and the nine part D programs, unchanged, on the last 40,000 bars Binance has published as monthly files. Counted: trades, trades that lost over 2%, worst trade. One stretch, run once, published whatever the result.
