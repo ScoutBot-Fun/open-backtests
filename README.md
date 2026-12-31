@@ -1,95 +1,97 @@
-# 可回測的交易研究
+# Open backtests
 
-每個題目附上規則、腳本和資料。任何人都能重算每個數字，或改規則再跑一次。
+Trading research you can rerun. Every topic comes with its rules, scripts and data, so anyone can recompute each number, or change a rule and run it again.
 
 ```bash
 pip install -r requirements.txt
-./run.sh check   # 用資料包重算第 001、004 題，不到一分鐘
-./run.sh ai      # 重跑第 005 題的 156 個程式，會下載約 2 MB 的幣安價格，約兩分鐘
-./run.sh full    # 第 001 題從原始鏈上成交開始，下載約 55 GB，需要約 10 GB 磁碟
+./run.sh check   # recompute topics 001 and 004 from the data packs, under a minute
+./run.sh ai      # rerun the 156 programs of topic 005; downloads about 2 MB of Binance prices, takes about two minutes
+./run.sh full    # topic 001 from the raw on-chain trades; downloads about 55 GB, needs about 10 GB of disk
 ```
 
-| # | Venue | 題目 | 結論 |
+| # | Venue | Question | Answer |
 |---|---|---|---|
-| 001 | Polymarket | [多個聰明錢同時買同一個市場，是好信號嗎？](topics/001-smart-money-consensus/PREREG.md) | 看不出等第三個人比較好 |
-| 004 | Polymarket | [用真實的掛單簿跟單，買得到嗎？賺不賺錢？](topics/004-copy-at-the-order-book/PREREG.md) | 這份名單跟了平均賠 7.8%（−10.9% 到 −4.6%） |
-| 005 | Binance（價格） | [AI 寫的交易程式，會照指令做嗎？](topics/005-does-ai-code-follow-the-order/PREREG.md) | 指令完整時會：60 個全對。只給一句「每筆最多虧 2%」時，9 個有 7 個沒守住 |
+| 001 | Polymarket | [When several "smart money" wallets buy the same market, is that a good signal?](topics/001-smart-money-consensus/PREREG.md) | We see no sign that waiting for a third wallet helps |
+| 004 | Polymarket | [If you copy trades against the real order book, can you get filled, and does it make money?](topics/004-copy-at-the-order-book/PREREG.md) | Copying this list lost 7.8% on average (−10.9% to −4.6%) |
+| 005 | Binance (prices) | [Does trading code written by AI follow the order?](topics/005-does-ai-code-follow-the-order/PREREG.md) | With a complete order, yes: 60 of 60 were correct. With one loose sentence, "Never risk more than 2% of my account on a trade", 7 of 9 broke the limit |
 
-## 一個題目怎麼做
+The preregistration files of topics 001 and 004 are in Chinese, as they were first written.
 
-1. **定題目：** 一個能用「是、不是、看不出來」回答的問題。
-2. **事前登記：** 在 `PREREG.md` 寫死名單、信號、進場價、費用和唯一一個主要檢定，提交之後才算報酬。之後的改動寫進「偏離紀錄」。
-3. **抓資料：** 每個 venue 的程式放在自己的資料夾。Polymarket 是 `pipeline/polymarket/fetch.py`，下載固定版本的公開資料，只留研究需要的欄位。
-4. **分類：** `pipeline/polymarket/classify.py` 用固定規則分市場類別，並和 Polymarket 自己的費率標籤核對。
-5. **回測：** `study.py`。挑錢包只能用當時已結算的市場；進場價用信號之後別人真的成交的價格；一定要有隨機對照組。
-6. **統計：** `analyze.py` 把結果寫進 `results.json`。同一場比賽的市場算同一組，一起重抽。
-7. **寫稿：** 內文的數字一律從 `results.json` 填入，不手打。
-8. **發布前檢查：** 手算範例測試通過、另一套算法抽查一致、用資料包從頭重跑結果相同、列出不能說明什麼。
+## How a topic is made
 
-## 分類的準確度（Polymarket）
+1. **Pick the question.** It must have an answer of "yes", "no" or "can't tell".
+2. **Preregister.** `PREREG.md` fixes the wallet list, the signal, the entry price, the fees and the single primary test. It is committed before any return is computed. Later changes go into its deviation log.
+3. **Get the data.** Code for each venue lives in its own folder. For Polymarket, `pipeline/polymarket/fetch.py` downloads a pinned version of public data and keeps only the columns the study needs.
+4. **Classify.** `pipeline/polymarket/classify.py` sorts markets into categories with fixed rules, and is checked against Polymarket's own fee labels.
+5. **Backtest.** This is `study.py`. Wallets are picked using only markets that had already settled at the time. The entry price is one that somebody else really traded at after the signal. A random control group is required.
+6. **Statistics.** `analyze.py` writes the results to `results.json`. Markets on the same match count as one group and are resampled together.
+7. **Write it up.** Every number in the text is filled in from `results.json`, never typed by hand.
+8. **Check before release.** The hand-worked examples pass, a second implementation agrees on a sample, a full rerun from the data pack gives the same results, and the write-up lists what the study cannot show.
 
-以 2026-05-01 到 08-08 建立的市場，和 Polymarket 的費率標籤比對（按成交金額）：體育標籤有 99.5% 分到體育類，天氣 94.9%，加密 98.6%。其他類別不細分。沒有費率標籤的市場無法核對。
+## How accurate the categories are (Polymarket)
 
-## 資料與限制（001）
+We compared markets created from 2026-05-01 to 08-08 with Polymarket's fee labels, weighted by traded value. Of the markets labelled sports, 99.5% landed in our sports category. For weather it was 94.9%, and for crypto 98.6%. Other categories are not split further. Markets without a fee label could not be checked.
 
-- 原始資料：Polyflux Research，[Polymarket on-chain trades, 2022-2026](https://huggingface.co/datasets/ieshuaganocry/polymarket-onchain-trades)，CC BY 4.0，到 2026-10-26 為止，不會再更新。
-- 資料包裡的錢包是編號（地址的雜湊值），不是地址。從原始資料重跑可以對回地址。
-- 資料包 `entries.parquet` 去掉了隨機對照組裡沒有成交價或還沒結算的列，不影響任何數字。
+## Data and limits (001)
 
-## 哪些地方用到信號當下還不知道的資訊
+- Raw data: Polyflux Research, [Polymarket on-chain trades, 2022-2026](https://huggingface.co/datasets/ieshuaganocry/polymarket-onchain-trades), CC BY 4.0. It ends on 2026-10-26 and will not be updated.
+- Wallets in the data pack are IDs (hashes of the address), not addresses. A rerun from the raw data can match them back to addresses.
+- `entries.parquet` in the data pack leaves out rows of the random control group that have no fill price or have not settled. This changes none of the numbers.
 
-- **沒有用到：** 挑錢包只用月初以前已結算的市場和以前的成交；信號只用當下以前的成交。
-- **成交條件：** 進場價是信號後 5 到 125 秒的成交均價。這段時間沒人買、均價不在 0.05 到 0.95 之間、或資料結束時還沒結算的，都不計入。跟單的人在信號當下還不知道這些。
-- **賽前／賽中分類：** `results.json` 的 `timing` 只在比賽於預定時間後 45 分鐘到 8 小時內結算時，才採信開賽時間。結算時間是事後資訊，所以這項分類只能參考，不能當成策略回測。
-- **同一群錢包：** `smart_linked` 用整個月的信號找出一起行動的錢包，也是事後資訊。
+## Where we use information that was not known at the time of the signal
 
-## 資料與限制（004）
+- **Not used in the selection:** wallets are picked only from markets settled, and trades made, before the start of the month. Signals use only earlier trades.
+- **Fill conditions:** the entry price is the average traded price from 5 to 125 seconds after the signal. An entry is dropped if nobody bought in that window, if the average is outside 0.05 to 0.95, or if the market had not settled when the data ends. Someone copying the trade could not know these things at the time of the signal.
+- **Before or during the match:** `timing` in `results.json` trusts a start time only when the match settled between 45 minutes and 8 hours after it. The settlement time is known only afterwards, so treat this split as a reference, not as a strategy backtest.
+- **Linked wallets:** `smart_linked` uses the whole month's signals to find wallets that act together. That is also hindsight.
 
-帶單人下單後，我們的引擎在中位數 2.6 秒內做決定，並存下當時的掛單簿。這裡用那份掛單簿，算出跟單的人實際買得到的價格。報酬只扣 Polymarket 手續費；另外收 1% 工具費時是 −8.8%。
+## Data and limits (004)
 
-| | 平均報酬（95% 範圍） | 筆數 |
+After a lead trader placed an order, our engine made its decision within a median of 2.6 seconds and saved the order book at that moment. Here we use that saved order book to work out the price a copier could really have got. Returns subtract only the Polymarket fee. With an extra 1% tool fee, the result is −8.8%.
+
+| | Average return (95% range) | Trades |
 |---|---|---|
-| 不追高，買得到才進場（主要檢定） | −7.8%（−10.9% 到 −4.6%） | 5,290 |
-| 最多追高 1 美分 | −6.1%（−8.5% 到 −3.7%） | 10,005 |
-| 不管多貴都買 | −8.9%（−10.4% 到 −7.4%） | 21,447 |
-| 帶單人自己，全部的單 | +2.9%（+1.0% 到 +4.7%） | 22,281 |
-| 帶單人自己，我們買得到的單 | −11.7%（−14.6% 到 −8.6%） | 5,307 |
-| 帶單人自己，我們買不到的單 | +7.4%（+5.2% 到 +9.7%） | 16,974 |
+| No chasing: enter only if the price is still available (primary test) | −7.8% (−10.9% to −4.6%) | 5,290 |
+| Chase by up to 1 cent | −6.1% (−8.5% to −3.7%) | 10,005 |
+| Buy at any price | −8.9% (−10.4% to −7.4%) | 21,447 |
+| The lead traders themselves, all orders | +2.9% (+1.0% to +4.7%) | 22,281 |
+| The lead traders themselves, orders we could fill | −11.7% (−14.6% to −8.6%) | 5,307 |
+| The lead traders themselves, orders we could not fill | +7.4% (+5.2% to +9.7%) | 16,974 |
 
-「買得到／買不到」是事後分的組，進場前不知道是哪一種，不能當成策略。
+"Could fill" and "could not fill" are groups made afterwards. Nobody knows which one a trade belongs to before entering, so this is not a strategy.
 
-- **能重算的：** 資料包能重算每一項的平均，和主要檢定的範圍。價格四捨五入到美分，所以少數平均會差 0.1 到 0.2 個百分點。
-- **不能重算的：** 其他範圍，以及從信號到進場價這一步。原始匯出檔列出我們追蹤的錢包，所以不公開；`study.py` 公開了作法，`counts.json` 的 `exact` 是用原始檔算出的結果。
-- **為什麼拆成兩張表：** 如果每一列都附上賽事編號，認出賽事的人可以從鏈上成交反推出錢包。所以 `entries.parquet` 沒有賽事、市場和日期，`events.parquet` 只有每場賽事的筆數和加總。170 列的市場種類太少見，帶單人價格留空。
-- **刪掉的日子：** 13 天裡有 5 天的掛單簿疑似過舊，照事前規則整天刪除。不刪的話是 −7.1%（−9.6% 到 −4.5%）。
-- **沒有隨機對照組：** 引擎只在這份名單的人下單時存掛單簿，所以無法拿隨機錢包比較。
-- **只代表一份名單、不到兩週。** 名單由我們自己的規則選出，規則不公開。換一份名單，結果可能不同。
-- **還沒結算的 103 筆沒有算進去。**
+- **What you can recompute:** the data pack reproduces every average, and the range of the primary test. Prices are rounded to the cent, so a few averages differ by 0.1 to 0.2 percentage points.
+- **What you cannot recompute:** the other ranges, and the step from signal to entry price. The original export lists the wallets we follow, so it is not public. `study.py` shows the method, and `exact` in `counts.json` holds the results from the original file.
+- **Why there are two tables:** if every row carried a match ID, anyone who recognised the match could work back to the wallets through the on-chain trades. So `entries.parquet` has no match, market or date, and `events.parquet` has only the count and the sums for each match. In 170 rows the market type is so rare that the lead trader's price is left blank.
+- **Dropped days:** on 5 of the 13 days the saved order books looked stale, so those days were removed whole, as the preregistered rule says. With them kept, the result is −7.1% (−9.6% to −4.5%).
+- **No random control group:** the engine saves an order book only when someone on this list trades, so there are no random wallets to compare with.
+- **One list, less than two weeks.** The list was chosen by our own rules, which are not public. Another list could give a different result.
+- **The 103 trades that had not settled are not counted.**
 
-## 資料與限制（005）
+## Data and limits (005)
 
-我們把交易指令交給 Claude Opus 5.6、Sonnet 5.6 和 Haiku 5.5，再用比特幣 2022 年 1 月到 2023 年 2 月的 15 分鐘價格跑它們寫的程式。
+We gave trading orders to Claude Opus 5.6, Sonnet 5.6 and Haiku 5.5, then ran the programs they wrote on 15-minute Bitcoin prices from January 2022 to February 2023.
 
-| 測試 | 程式數 | 結果 |
+| Test | Programs | Result |
 |---|---|---|
-| 20 條完整指令，附一頁定義 | 60 | 60 個每一根 K 線都跟標準答案一樣 |
-| 同樣的指令，拿掉定義 | 60 | 16 個交易變了 |
-| 只給一句「每筆最多虧帳戶的 2%」 | 9 | 7 個至少有一筆虧超過 2%，最多 4.45% |
-| 另外兩句口語指令 | 18 | 沒有標準答案，只比較差異 |
-| 那句 2% 的話，加上八行說明 | 9 | 9 個都守住，最多虧 1.19% |
+| 20 complete orders, with a page of definitions | 60 | All 60 matched the reference answer on every bar |
+| The same orders without the definitions | 60 | 16 traded differently |
+| One sentence: "Buy breakouts on Bitcoin. Never risk more than 2% of my account on a trade." | 9 | 7 had at least one trade that lost more than 2%; the worst lost 4.45% |
+| Two other loosely worded orders | 18 | No reference answer; we only compared how they differ |
+| The 2% sentence plus eight lines of detail | 9 | All 9 kept the limit; the worst trade lost 1.19% |
 
-- **檔案：** `subject/` 是給模型的指令，`runs/` 是模型寫的程式和分數，`refs.py` 是標準答案，`engine.py` 是模擬器，`broken.py` 是 20 個故意寫錯的程式，用來確認檢查抓得到錯。
-- **還沒有外人驗證過。** 指令、標準答案和模擬器都由一個 Opus 5.6 agent 寫成，而 Opus 5.6 也是受測模型。歡迎找錯。
-- **不是模型排名。** 三個模型都來自同一家公司，每條完整指令只試一次。
-- **八行說明只用一個策略測過。** 其中 8% 的跌幅假設，是看過價格之後才選的。前後兩輪也不只差那八行：前一輪的對話裡還有另外兩句指令和那頁定義。
-- **模擬器只在每根 K 線收盤時看價格。** 真的把停損單掛在交易所，結果會不同。
-- **不報告報酬。** 這個題目只問程式有沒有照指令做，不問策略賺不賺錢。
+- **Files:** `subject/` holds the orders given to the models, `runs/` the programs they wrote and the scores, `refs.py` the reference answers and `engine.py` the simulator. `broken.py` holds 20 programs that are wrong on purpose, to confirm that the check catches mistakes.
+- **Nobody outside has verified this yet.** The orders, the reference answers and the simulator were all written by one Opus 5.6 agent, and Opus 5.6 is also one of the models tested. Please look for mistakes.
+- **This is not a model ranking.** All three models come from the same company, and each complete order was tried once per model.
+- **The eight lines were tested on one strategy only.** The 8% price drop they assume was chosen after seeing the prices. The two rounds also differ in more than those eight lines: the earlier conversations also contained the two other sentences and the page of definitions.
+- **The simulator looks at the price only when a bar closes.** With a stop order resting on the exchange, results would differ.
+- **No returns are reported.** This topic asks only whether the code follows the order, not whether the strategy makes money.
 
-## 授權
+## Licence
 
-- 腳本：MIT，見 `LICENSE`。
-- `data-pack/001/` 的資料：CC BY 4.0，由 Polyflux Research 的資料集篩選、彙總而來，使用時請註明出處。
-- `data-pack/004/` 的資料：CC BY 4.0，由 ScoutBot.Fun 的引擎紀錄去識別化而來。
-- 第 005 題的價格由 `fetch_prices.py` 直接從幣安公開資料下載，repo 裡不附價格檔。
+- Scripts: MIT, see `LICENSE`.
+- Data in `data-pack/001/`: CC BY 4.0, filtered and aggregated from the Polyflux Research dataset. Please credit the source.
+- Data in `data-pack/004/`: CC BY 4.0, de-identified from the ScoutBot.Fun engine's records.
+- Prices for topic 005 are downloaded by `fetch_prices.py` directly from Binance's public data. The repo contains no price files.
 
-本專案是歷史資料分析，不是投資建議。
+This project analyses historical data. It is not investment advice.
